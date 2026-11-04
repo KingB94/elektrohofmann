@@ -53,10 +53,10 @@ export const business = {
     { days: "Montag – Freitag", time: "08:00 – 18:00 Uhr" },
     { days: "Samstag / Sonntag", time: "geschlossen" },
   ],
-  // TODO: Aktuelle Bewertungsanzahl bei Google prüfen und anpassen.
+  // Stand November 2026: 59 Bewertungen, Schnitt 5,0.
   rating: {
     value: 5.0,
-    countLabel: "4",
+    countLabel: "59",
   },
   googleMapsUrl:
     "https://www.google.com/maps/place/Florian+Hofmann/@47.8994536,12.7325377,17z",
