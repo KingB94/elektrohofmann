@@ -7,16 +7,16 @@
   "bildKlein": "/images/bildKlein.jpg",
   "galerie": [
     {
-      "bild": "/images/galerie/0/bild.jpg",
-      "alt": "Teleskoplader von Elektro Hofmann im Einsatz vor dem Betriebsgebäude"
+      "bild": "/images/galerie/0/bild.jpeg",
+      "alt": "PV Dachmontage"
     },
     {
-      "bild": "/images/galerie/1/bild.jpg",
-      "alt": "Luftbild des Betriebsgeländes in Wonneberg-Greinachtal"
+      "bild": "/images/galerie/1/bild.jpeg",
+      "alt": "LED Beleuchtung einer Duschnische"
     },
     {
-      "bild": "/images/galerie/2/bild.jpg",
-      "alt": "Elektroinstallation in einer Gewerbehalle"
+      "bild": "/images/galerie/2/bild.jpeg",
+      "alt": "Indirekte Beleuchtung eines Raums"
     }
   ],
   "vertrauen": [
